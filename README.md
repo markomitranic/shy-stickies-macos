@@ -1,3 +1,5 @@
+!! Abandoned in favour of https://github.com/markomitranic/shy-menubar-macos
+
 # Shy Stickies
 
 A minimal macOS menu bar utility that toggles the Stickies app (launch/quit). Left-click the sticky note to toggle, right-click to quit. No dock icon, no windows, no settings.
