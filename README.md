@@ -4,6 +4,8 @@ A minimal macOS menu bar utility that toggles the Stickies app (launch/quit). Le
 
 macOS Tahoe (26.x) only.
 
+![demo](demo.gif)
+
 ## Build
 
 ```
